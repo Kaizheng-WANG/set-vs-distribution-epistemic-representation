@@ -1,0 +1,11 @@
+checkpoint: null
+# name: strong/batchEnsembleV3
+name: strong/batchEnsemble
+save_dir: ${env:EXPERIMENT_LOCATION}/Cam17_final
+eval: true
+checkpoint_metric: val_b_acc
+data_class: Camelyon17BaseDataModule
+data: ../default_Camelyon17BaseDataModule_strong.yaml
+model_class: BatchEnsembleResNetClassifier
+model: ../../default_configs/medical/default_batchEnsembleResNetClassifier.yaml
+trainer: ../default_LightningTrainer_final.yaml

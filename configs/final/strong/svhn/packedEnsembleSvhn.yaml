@@ -1,0 +1,10 @@
+checkpoint: null
+name: strong/packedEnsemble
+save_dir: ${env:EXPERIMENT_LOCATION}/svhn
+eval: true
+checkpoint_metric: val_b_acc
+data_class: SVHNDataModule
+data: ../default_SVHNDataModule_strong.yaml
+model_class: PackedEnsembleResNetClassifier
+model: ../../default_configs/SVHN/default_packedEnsembleResNetClassifierSVHN.yaml
+trainer: ../default_LightningTrainer_SVHN.yaml

@@ -1,0 +1,29 @@
+path: ${env:DATASET_LOCATION}/filtered_crop1
+batch_size: 128
+num_workers: 8
+train_dir: ${path}/train
+val_dir: ${path}/val
+test_dir: ${path}/test
+# ood_dir: ${path}/test
+# ood_dir: ${path}/ood_smd_ssave
+# ood_dir: ${path}/corrupted_test/contrast_1
+# ood_dir: ${path}/corrupted_test/contrast_3
+# ood_dir: ${path}/corrupted_test/contrast_5
+# ood_dir: ${path}/corrupted_test/contrast_raindrop_1
+# ood_dir: ${path}/corrupted_test/contrast_raindrop_3
+# ood_dir: ${path}/corrupted_test/contrast_raindrop_5
+# ood_dir: ${path}/corrupted_test/frost_1
+# ood_dir: ${path}/corrupted_test/frost_3
+# ood_dir: ${path}/corrupted_test/frost_5
+# ood_dir: ${path}/corrupted_test/frost_fog_1
+# ood_dir: ${path}/corrupted_test/frost_fog_3
+# ood_dir: ${path}/corrupted_test/frost_fog_5
+# ood_dir: ${path}/corrupted_test/gaussian_noise_1
+# ood_dir: ${path}/corrupted_test/gaussian_noise_3
+# ood_dir: ${path}/corrupted_test/gaussian_noise_5
+# ood_dir: ${path}/corrupted_test/gaussian_noise_contrast_1
+# ood_dir: ${path}/corrupted_test/gaussian_noise_contrast_3
+ood_dir: ${path}/corrupted_test/gaussian_noise_contrast_5
+sampling_factor: -4.0
+val_subset: 1.0
+augmentations: strong

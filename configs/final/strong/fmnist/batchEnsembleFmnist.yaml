@@ -1,0 +1,10 @@
+checkpoint: null
+name: strong/batchEnsemble
+save_dir: ${env:EXPERIMENT_LOCATION}/fmnist
+eval: true
+checkpoint_metric: val_b_acc
+data_class: FMNISTDataModule
+data: ../default_FmnistDataModule_strong.yaml
+model_class: BatchEnsembleResNetClassifier
+model: ../../default_configs/fmnist/default_batchEnsembleResNetClassifierFmnist.yaml
+trainer: ../default_LightningTrainer_Fmnist.yaml

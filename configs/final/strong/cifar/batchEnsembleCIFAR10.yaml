@@ -1,0 +1,10 @@
+checkpoint: null
+name: strong/batchEnsemble
+save_dir: ${env:EXPERIMENT_LOCATION}/cifar10
+eval: true
+checkpoint_metric: val_b_acc
+data_class: CIFAR10DataModule
+data: ../default_CifarDataModule_strong.yaml
+model_class: BatchEnsembleResNetClassifier
+model: ../../default_configs/cifar10/default_batchEnsembleResNetClassifierCifar.yaml
+trainer: ../default_LightningTrainer_cifar.yaml

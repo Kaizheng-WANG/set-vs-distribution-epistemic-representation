@@ -1,0 +1,45 @@
+{
+    "name": "my_test",
+    "use_tissue_detection": true,
+    "keep_annotated_tiles_despite_too_little_tissue_coverage": false,
+    "tissue_coverage": 0.8,
+    "processing_level": 5,
+    "blocked_threads": 2,
+    "patches_per_tile": 4,
+    "overlap": 0.0,
+    "annotation_overlap": 0.0,
+    "patch_size": 256,
+    "calibration": {
+        "use_non_pixel_lengths": false,
+        "patch_size_microns": 64,
+        "resize": false
+    },
+
+    "slides_dir": "/staging/leuven/stg_00155/internship/MIA/datasets/images/",
+    "annotation_dir": "/staging/leuven/stg_00155/internship/MIA/datasets/xml/",
+    "annotation_file_format": "xml",
+    "output_path": "/staging/leuven/stg_00190/UB_Results/Camelyon17/",
+    "skip_unlabeled_slides": true,
+    "save_annotated_only": false,
+    "output_format": "jpeg",
+    "metadata_format": "csv",
+    "show_mode": false,
+    "label_dict": {
+        "non_tumor": {
+            "type": "==",
+            "threshold": 0,
+            "annotated": false
+        },
+        "Tumor": {
+            "type": ">",
+            "threshold": 0,
+            "annotated": true
+        }
+    },
+    "model": {
+        "type": "resnet",
+        "num_layers": 50,
+        "opti_metric": "val_accuracy"
+    },
+    "overlapping_annotations_verbose": true
+}

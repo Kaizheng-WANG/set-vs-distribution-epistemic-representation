@@ -1,0 +1,8 @@
+path: ${env:DATASET_LOCATION}/cifar10/
+batch_size: 128
+num_workers: 8
+ood_dataset_name: CIFAR
+# ood_dataset_name: SVHN
+# ood_dataset_name: FMNIST
+val_subset: 0.1
+augmentations: crop

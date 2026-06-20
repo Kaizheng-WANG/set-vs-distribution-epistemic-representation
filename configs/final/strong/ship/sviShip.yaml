@@ -1,0 +1,10 @@
+checkpoint: null
+name: strong/svi
+save_dir: ${env:EXPERIMENT_LOCATION}/ship_image
+eval: true
+checkpoint_metric: val_b_acc
+data_class: FolderClassificationDataModule
+data: ../default_ShipDataModule_strong.yaml
+model_class: SVIResNetClassifier
+model: ../../default_configs/ships/default_SVIResNetClassifierShip.yaml
+trainer: ../default_LightningTrainer_ship.yaml

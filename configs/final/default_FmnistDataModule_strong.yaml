@@ -1,0 +1,9 @@
+path: ${env:DATASET_LOCATION}/fmnist/
+batch_size: 128
+num_workers: 8
+# ood_dataset_name: FMNIST
+ood_dataset_name: SVHN
+# ood_dataset_name: CIFAR
+# sampling_factor: -4.0
+val_subset: 0.1
+augmentations: crop
